@@ -1,0 +1,90 @@
+/* UltraFinance Design System — Bespoke Fintech Palette */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap');
+
+:root {
+  /* Light Mode — Warm, breathable, human */
+  --bg-body: #fafbfd;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f8f9fb;
+  --bg-elevated: #f3f5f8;
+  --border-subtle: #ebedf2;
+  --border-default: #dde0e7;
+
+  --text-primary: #1a1d26;
+  --text-secondary: #5c6170;
+  --text-tertiary: #8f95a3;
+  --text-inverse: #ffffff;
+
+  --accent: #0d9462;
+  --accent-hover: #0b7d53;
+  --accent-subtle: rgba(13, 148, 98, 0.08);
+  --accent-muted: rgba(13, 148, 98, 0.15);
+
+  --blue: #3b6fdf;
+  --blue-subtle: rgba(59, 111, 223, 0.08);
+  --indigo: #6366f1;
+  --indigo-subtle: rgba(99, 102, 241, 0.08);
+  --amber: #d97706;
+  --amber-subtle: rgba(217, 119, 6, 0.08);
+  --cyan: #0891b2;
+  --cyan-subtle: rgba(8, 145, 178, 0.08);
+
+  --positive: #0d9462;
+  --positive-bg: rgba(13, 148, 98, 0.06);
+  --negative: #dc2c42;
+  --negative-bg: rgba(220, 44, 66, 0.06);
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.05);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.06);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+[data-theme='dark'] {
+  --bg-body: #0c0e14;
+  --bg-surface: #14161e;
+  --bg-surface-hover: #1a1d28;
+  --bg-elevated: #1e2130;
+  --border-subtle: #1e2130;
+  --border-default: #282c3a;
+
+  --text-primary: #ebeef5;
+  --text-secondary: #8b90a0;
+  --text-tertiary: #5c6170;
+  --text-inverse: #0c0e14;
+
+  --accent: #2dd4a0;
+  --accent-hover: #26b88a;
+  --accent-subtle: rgba(45, 212, 160, 0.08);
+  --accent-muted: rgba(45, 212, 160, 0.12);
+
+  --blue: #6b93e8;
+  --blue-subtle: rgba(107, 147, 232, 0.1);
+  --indigo: #8183f0;
+  --indigo-subtle: rgba(129, 131, 240, 0.1);
+  --amber: #f0a020;
+  --amber-subtle: rgba(240, 160, 32, 0.1);
+  --cyan: #22c3de;
+  --cyan-subtle: rgba(34, 195, 222, 0.1);
+
+  --positive: #2dd4a0;
+  --positive-bg: rgba(45, 212, 160, 0.08);
+  --negative: #f0506e;
+  --negative-bg: rgba(240, 80, 110, 0.08);
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.2);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.3);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.35);
+}
